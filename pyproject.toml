@@ -11,7 +11,9 @@ authors = [{name = "billwallis"}]
 readme = "README.md"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "forest @ git+https://github.com/billwallis/forest@v0.0.1",
+]
 
 [project.scripts]
 bills-sql-linter = "bills_sql_linter.main:main"
